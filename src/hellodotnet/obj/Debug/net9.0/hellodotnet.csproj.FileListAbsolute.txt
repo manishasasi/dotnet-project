@@ -1,0 +1,14 @@
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\bin\Debug\net9.0\hellodotnet.exe
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\bin\Debug\net9.0\hellodotnet.deps.json
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\bin\Debug\net9.0\hellodotnet.runtimeconfig.json
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\bin\Debug\net9.0\hellodotnet.dll
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\bin\Debug\net9.0\hellodotnet.pdb
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.AssemblyInfo.cs
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.dll
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\refint\hellodotnet.dll
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.pdb
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\hellodotnet.genruntimeconfig.cache
+C:\Users\Admin\Downloads\dotnetproject\src\hellodotnet\obj\Debug\net9.0\ref\hellodotnet.dll
